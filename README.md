@@ -4,6 +4,8 @@
 
 ### [⬇ Скачать для Windows и Mac](https://github.com/ValjuhaFF/obs-scene-panel-releases/releases/latest)
 
+<p align="center"><a href="https://youtu.be/htkEP4CkAFw"><img src="assets/video.webp" alt="Смотреть ролик о панелях на YouTube" width="720"></a><br><a href="https://youtu.be/htkEP4CkAFw">▶ Посмотреть панели в деле — 2,5 минуты на YouTube</a></p>
+
 ![Окно OBS с двумя доками: «Оформление» и Motion FX](assets/hero.webp)
 
 **Что внутри:** [цвет](#цвет) · [движение камеры](#движение-камеры) · [оформление вебки](#оформление-вебки) · [стингеры](#стингеры) · [Stream Deck и клавиши](#stream-deck-и-горячие-клавиши) · [установка](#установка)
